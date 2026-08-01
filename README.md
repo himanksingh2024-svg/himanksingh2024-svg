@@ -6,7 +6,7 @@ B.Tech CSE @ VIT Chennai | Data Science & ML | Open Source Contributor
 
 ## 🚀 About Me
 
-- 🎓 2nd year CS student (Batch 2024–2028) building at the intersection of AI and real-world impact
+- 🎓 3rd year CS student (Batch 2024–2028) building at the intersection of AI and real-world impact
 - 🔬 Open source contributor to **Mesa** (Python Software Foundation) — PR #383 merged
 - 🤖 I build ML models, deploy them, and make them actually useful
 - 📍 Currently seeking remote ML / Python / Data Science internships
@@ -33,15 +33,13 @@ B.Tech CSE @ VIT Chennai | Data Science & ML | Open Source Contributor
 | [Face Dodge Game](https://github.com/himanksingh2024-svg/Face-Dodge-Game) | Real-time face-controlled game using computer vision | Python, MediaPipe, OpenCV |
 
 ---
-
 ## 🌱 Open Source
 
 **Mesa (Python Software Foundation)**
+- 🏆 Completed GSoC 2026 with Mesa (PSF) — built Boltzmann Wealth and SIR Epidemic models with Solara visualization
 - ✅ PR #383 merged — fixed FileNotFoundError in `aco_tsp` example
 - 🔄 PR #431 open — frontmatter README standard for `aco_tsp`
 - 👀 Reviewed PRs #382 and #423
-- 📋 GSoC 2026 proposal submitted for "Reviving Mesa-Examples"
-
 ---
 
 ## 📫 Let's Connect
