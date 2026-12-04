@@ -91,7 +91,7 @@
 <h3>📡 Live Telemetry & 3D Contribution Skyline</h3>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=himanksingh2024-svg&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=himanksingh2024-svg&theme=github-dark-blue&hide_border=true&background=0D1117" width="65%" />
 </p>
 
 <p align="center">
