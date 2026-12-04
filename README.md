@@ -24,7 +24,7 @@
       <ul>
         <li>🏆 <b>Google Summer of Code 2026:</b> Completed GSoC with <b>Mesa (Python Software Foundation)</b>. Built Boltzmann Wealth and SIR Epidemic models with Solara visualization.</li>
         <li>🤖 <b>AI & Automation:</b> Building Agentic AI, LLM apps, and NLP pipelines using LLaMA 3.3 and Groq API.</li>
-        <li>📍 <b>Status:</b> Currently seeking remote <b>ML / Python / Data Science internships</b>. Let's build something.</li>
+        <li>📍 <b>Status:</b> Seeking remote <b>ML / Python / Data Science internships</b>. Let's build something.</li>
       </ul>
     </td>
     <td width="45%" valign="top">
@@ -41,17 +41,29 @@
 
 <br/>
 
-<!-- GSoC & Open Source Highlight -->
-<h3>🌍 Open Source Contributions</h3>
-<blockquote>
-  <p><b>Mesa (Python Software Foundation)</b></p>
-  <ul>
-    <li>🏅 <b>GSoC 2026 Alumnus:</b> Engineered core visualization models (Boltzmann Wealth & SIR Epidemic).</li>
-    <li>✅ <b>Merged:</b> <a href="https://github.com/projectmesa/mesa/pull/383">PR #383</a> (Fixed FileNotFoundError in <code>aco_tsp</code> example).</li>
-    <li>🔄 <b>Active:</b> <a href="https://github.com/projectmesa/mesa/pull/431">PR #431</a> (Frontmatter README architecture for <code>aco_tsp</code>).</li>
-    <li>👀 <b>Reviewed:</b> Community PRs #382 and #423.</li>
-  </ul>
-</blockquote>
+<!-- EXPANDED: Open Source Contribution Block -->
+<h3>🌍 Open Source & Community</h3>
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      <b>Python Software Foundation (Mesa)</b><br/>
+      <i>Agent-based modeling in Python</i>
+      <ul>
+        <li>🏅 <b>GSoC 2026 Alumnus:</b> Engineered core visualization models (Boltzmann Wealth & SIR Epidemic).</li>
+        <li>✅ <b>Merged:</b> <a href="https://github.com/projectmesa/mesa/pull/383">PR #383</a> (Fixed FileNotFoundError in <code>aco_tsp</code> example).</li>
+        <li>🔄 <b>Active:</b> <a href="https://github.com/projectmesa/mesa/pull/431">PR #431</a> (Frontmatter README architecture for <code>aco_tsp</code>).</li>
+        <li>👀 <b>Reviewed:</b> Community PRs #382 and #423.</li>
+      </ul>
+    </td>
+    <td width="40%" valign="top">
+      <b>First Contributions</b><br/>
+      <i>Open Source Ecosystem</i>
+      <ul>
+        <li>✅ <b>Merged:</b> Pushed my profile to the official <code>firstcontributions</code> network, joining the global open-source community directory.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -91,11 +103,15 @@
 <h3>📡 Live Telemetry & 3D Contribution Skyline</h3>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=himanksingh2024-svg&theme=github-dark-blue&hide_border=true&background=0D1117" width="65%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=himanksingh2024-svg&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" width="100%" />
 </p>
 
 <p align="center">
   <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=himanksingh2024-svg&theme=github-dark-blue&hide_border=true&background=0D1117" width="65%" />
 </p>
 
 <!-- Bottom Wave -->
