@@ -98,8 +98,9 @@
 <h3>📡 Live Telemetry & Coding Stats</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=himanksingh2024-svg&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanksingh2024-svg&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF" width="49%" />
+  <img src="https://img.shields.io/github/followers/himanksingh2024-svg?label=Followers&style=for-the-badge&color=0D1117&labelColor=161B22&logo=github" />
+  <img src="https://img.shields.io/github/stars/himanksingh2024-svg?label=Total%20Stars&style=for-the-badge&color=0D1117&labelColor=161B22&logo=star" />
+  <img src="https://komarev.com/ghpvc/?username=himanksingh2024-svg&label=Profile%20Views&color=1f6feb&style=for-the-badge" />
 </p>
 
 <p align="center">
