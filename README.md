@@ -97,11 +97,7 @@
 <!-- 3D Isometric Contribution Skyline & Stats -->
 <h3>📡 Live Telemetry & Coding Stats</h3>
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/himanksingh2024-svg?label=Followers&style=for-the-badge&color=0D1117&labelColor=161B22&logo=github" />
-  <img src="https://img.shields.io/github/stars/himanksingh2024-svg?label=Total%20Stars&style=for-the-badge&color=0D1117&labelColor=161B22&logo=star" />
-  <img src="https://komarev.com/ghpvc/?username=himanksingh2024-svg&label=Profile%20Views&color=1f6feb&style=for-the-badge" />
-</p>
+
 
 <p align="center">
   <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" />
