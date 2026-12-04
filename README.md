@@ -1,16 +1,11 @@
-<!-- Full-Width Gradient Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f2942,100:1a4b6e&height=190&section=header&text=Himank%20Singh&fontSize=44&fontColor=58A6FF&fontAlignY=38&desc=GSoC%20'26%20%40%20Python%20Software%20Foundation%20%E2%80%A2%20Data%20Science%20%26%20ML&descAlignY=62&descSize=15&descColor=C9D1D9&animation=fadeIn" width="100%" />
-</p>
-
 <!-- Minimalist Action Strip -->
+<br/>
 <p align="center">
   <a href="https://www.linkedin.com/in/himank-singh-519492375/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" /></a>
   <a href="mailto:himank.singh2024@vitstudent.ac.in"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF" /></a>
   <a href="https://huggingface.co/himank147"><img src="https://img.shields.io/badge/Hugging%20Face-0D1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E" /></a>
   <a href="https://github.com/himanksingh2024-svg"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
-
 <br/>
 
 <!-- 2-Column Bento Overview -->
@@ -41,7 +36,7 @@
 
 <br/>
 
-<!-- EXPANDED: Open Source Contribution Block -->
+<!-- Open Source Contribution Block -->
 <h3>🌍 Open Source & Community</h3>
 <table>
   <tr>
@@ -99,11 +94,12 @@
 
 <br/>
 
-<!-- Live Telemetry & 3D Isometric Contribution Skyline -->
-<h3>📡 Live Telemetry & 3D Contribution Skyline</h3>
+<!-- 3D Isometric Contribution Skyline & Stats -->
+<h3>📡 Live Telemetry & Coding Stats</h3>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=himanksingh2024-svg&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" width="100%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=himanksingh2024-svg&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanksingh2024-svg&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF" width="49%" />
 </p>
 
 <p align="center">
@@ -112,9 +108,4 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=himanksingh2024-svg&theme=github-dark-blue&hide_border=true&background=0D1117" width="65%" />
-</p>
-
-<!-- Bottom Wave -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f2942,100:1a4b6e&height=90&section=footer" width="100%" />
 </p>
