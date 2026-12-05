@@ -1,6 +1,7 @@
-<!-- Minimalist Action Strip -->
+<!-- Action Strip -->
 <br/>
 <p align="center">
+  <a href="[LINK_TO_YOUR_RESUME_PDF_OR_DRIVE_LINK]"><img src="https://img.shields.io/badge/View%20Resume-2EA043?style=for-the-badge&logo=readdotcv&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/himank-singh-519492375/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" /></a>
   <a href="mailto:himank.singh2024@vitstudent.ac.in"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF" /></a>
   <a href="https://huggingface.co/himank147"><img src="https://img.shields.io/badge/Hugging%20Face-0D1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E" /></a>
@@ -24,11 +25,11 @@
     </td>
     <td width="45%" valign="top">
       <h3>🛠️ Tech Matrix</h3>
-      <p><b>Languages:</b> Python, SQL, C++, C, JavaScript</p>
+      <p><b>Languages:</b> Python, SQL</p>
       <p><b>ML & AI:</b> Scikit-learn, Pandas, NumPy, LLaMA 3.3, Groq, MediaPipe</p>
       <p><b>Ops & Tools:</b> Docker, Streamlit, Hugging Face, n8n, Make.com</p>
       <p align="center">
-        <img src="https://skillicons.dev/icons?i=py,cpp,c,js,postgres,docker,sklearn,git,linux,vscode&perline=5" />
+        <img src="https://skillicons.dev/icons?i=py,postgres,docker,sklearn,git,linux,vscode&perline=4" />
       </p>
     </td>
   </tr>
@@ -51,10 +52,10 @@
       </ul>
     </td>
     <td width="40%" valign="top">
-      <b>First Contributions</b><br/>
-      <i>Open Source Ecosystem</i>
+      <b>Shamy Arabic NLP</b><br/>
+      <i>Levantine Arabic NLP Pipeline</i>
       <ul>
-        <li>✅ <b>Merged:</b> Pushed my profile to the official <code>firstcontributions</code> network, joining the global open-source community directory.</li>
+        <li>✅ <b>Merged:</b> <a href="https://github.com/omarelshamy25x/shamy-arabic-nlp/pull/98">PR #98</a> (Engineered comprehensive docstrings and test coverage for the <code>DialectClassifier</code> architecture).</li>
       </ul>
     </td>
   </tr>
@@ -68,7 +69,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🚢 <a href="https://huggingface.co/spaces/himank147/titanic-survival-predictor">Titanic Survival Predictor</a></h4>
+      <h4>🚢 <a href="https://huggingface.co/spaces/himank147/titanic-survival-predictor">Titanic Survival Predictor</a> <a href="https://huggingface.co/spaces/himank147/titanic-survival-predictor"><img src="https://img.shields.io/badge/🟢%20Live%20Demo-2EA44F?style=flat-square" /></a></h4>
       <p>End-to-end Random Forest classification model achieving <b>84.4% accuracy</b>, containerized and deployed live on Hugging Face Spaces.</p>
       <code>Python</code> <code>Random Forest</code> <code>Streamlit</code> <code>Docker</code>
     </td>
@@ -96,8 +97,6 @@
 
 <!-- 3D Isometric Contribution Skyline & Stats -->
 <h3>📡 Live Telemetry & Coding Stats</h3>
-
-
 
 <p align="center">
   <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" />
